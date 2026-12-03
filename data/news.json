@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "sideboard-guide",
+      "title": "How to build effective sideboards in Cyberpunk TCG",
+      "excerpt": "How much can 7 cards really change your deck? Quite a lot if you know how to pick them! Get some quick tips to help you build game-changing sideboards.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/5JW1vgLXbk1tw7vIvuxSuQ/acec200a848ed182365628da3694de16/RoyceSplash.png",
+      "date": "2026-12-02",
+      "url": "https://cyberpunktcg.com/blog/sideboard-guide",
+      "seen": "2026-12-03"
+    },
+    {
       "id": "wnc-showdown-decks",
       "title": "5 Night City Showdown Winning Decklists from the Community",
       "excerpt": "The first Cyberpunk TCG players have already earned their legend by taking down Night City Showdown tournaments. Today we’re going to take a look at some of their winning decklists.\n",
@@ -623,5 +632,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-11-28T07:36:15.532Z"
+  "updatedAt": "2026-12-03T08:56:04.836Z"
 }
