@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "legality-philosophy",
+      "title": "Managing Card Legality in Cyberpunk TCG",
+      "excerpt": "Discover how we're going to manage card bans and future legality in Cyberpunk TCG.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/5eewpjh8ssArcLtP0EOyEU/97edf18fe417cd46ae944377f43a59ba/NCPDSplash.png",
+      "date": "2026-12-04",
+      "url": "https://cyberpunktcg.com/blog/legality-philosophy",
+      "seen": "2026-12-05"
+    },
+    {
       "id": "sideboard-guide",
       "title": "How to build effective sideboards in Cyberpunk TCG",
       "excerpt": "How much can 7 cards really change your deck? Quite a lot if you know how to pick them! Get some quick tips to help you build game-changing sideboards.",
@@ -632,5 +641,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-03T08:56:04.836Z"
+  "updatedAt": "2026-12-05T07:33:59.689Z"
 }
