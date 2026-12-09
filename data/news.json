@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "eor-chicago-kbyg",
+      "title": "Know Before You Go: Important Information for all Edgerunner Open Regional Chicago Players and Attendees",
+      "excerpt": "Edgerunner Open Regional Chicago is a big event. Here’s all of the essential information you need to know ahead of our first EOR this weekend.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/5qH1RNTlKZg33qEsIsIlkT/4c3415e411e2bfa15a08af822cb70b1e/26-9-14_YourNewLife_Final.webp",
+      "date": "2026-12-07",
+      "url": "https://cyberpunktcg.com/blog/eor-chicago-kbyg",
+      "seen": "2026-12-09"
+    },
+    {
       "id": "legality-philosophy",
       "title": "Managing Card Legality in Cyberpunk TCG",
       "excerpt": "Discover how we're going to manage card bans and future legality in Cyberpunk TCG.",
@@ -641,5 +650,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-05T07:33:59.689Z"
+  "updatedAt": "2026-12-09T08:11:01.387Z"
 }
