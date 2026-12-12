@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "set-2-mechanics",
+      "title": "Introducing the new mechanics of Edgerunners: Burn Bright",
+      "excerpt": "Get an early look at two new game mechanics arriving with Edgerunners: Burn Bright — Breach and Chrome.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/6nCZN2VQH2TpAHBAcnBI7y/9f0f8a934feb170e059110b35ff52593/Maine2.png",
+      "date": "2026-12-11",
+      "url": "https://cyberpunktcg.com/blog/set-2-mechanics",
+      "seen": "2026-12-12"
+    },
+    {
       "id": "eor-chicago-kbyg",
       "title": "Know Before You Go: Important Information for all Edgerunner Open Regional Chicago Players and Attendees",
       "excerpt": "Edgerunner Open Regional Chicago is a big event. Here’s all of the essential information you need to know ahead of our first EOR this weekend.",
@@ -650,5 +659,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-09T08:11:01.387Z"
+  "updatedAt": "2026-12-12T07:57:03.118Z"
 }
