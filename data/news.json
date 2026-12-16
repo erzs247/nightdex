@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "chicago-recap",
+      "title": "EOR Chicago Recap: Metagame Movements, Brilliant Brews, and Worthy Winners from our Inaugural Edgerunner Open Regional ",
+      "excerpt": "With our first EOR in the books, let’s look back at some of the biggest moments and storylines from the tournament.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/IrWpXM1YhABeditFILQeO/5b384d4e4fa625934b23c2c36c3c74da/20261213_EORChicago_Cora-Kennedy_02754.jpg",
+      "date": "2026-12-15",
+      "url": "https://cyberpunktcg.com/blog/chicago-recap",
+      "seen": "2026-12-16"
+    },
+    {
       "id": "set-2-mechanics",
       "title": "Introducing the new mechanics of Edgerunners: Burn Bright",
       "excerpt": "Get an early look at two new game mechanics arriving with Edgerunners: Burn Bright — Breach and Chrome.",
@@ -659,5 +668,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-12T07:57:03.118Z"
+  "updatedAt": "2026-12-16T02:25:05.236Z"
 }
