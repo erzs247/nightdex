@@ -2,6 +2,15 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "chicago-el-winners",
+      "title": "Encrypted Legend Roundup: All 26 Winning Decklists from EOR Chicago",
+      "excerpt": "The very first Encrypted Legend promos have been handed out to top performers at EOR Chicago. Here’s a look at the players and decks that secured each one.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/1yXM0JxR1xDyI1PTh8exJN/815e0e1efb79fa384d537ec4dc04a51f/Alt_Splash.png",
+      "date": "2026-12-18",
+      "url": "https://cyberpunktcg.com/blog/chicago-el-winners",
+      "seen": "2026-12-22"
+    },
+    {
       "id": "chicago-recap",
       "title": "EOR Chicago Recap: Metagame Movements, Brilliant Brews, and Worthy Winners from our Inaugural Edgerunner Open Regional ",
       "excerpt": "With our first EOR in the books, let’s look back at some of the biggest moments and storylines from the tournament.",
@@ -668,5 +677,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-16T02:25:05.236Z"
+  "updatedAt": "2026-12-22T14:13:05.769Z"
 }
