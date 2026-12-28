@@ -2,6 +2,24 @@
   "source": "https://cyberpunktcg.com/blog",
   "items": [
     {
+      "id": "holiday-card-reveals",
+      "title": "Our Holiday Gift to You: 4 Fresh Edgerunners: Burn Bright Card Reveals!",
+      "excerpt": "Thanks for an amazing year, Chooms. Whatever you’re doing this holiday season, here are some bonus card reveals for you to enjoy!",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/6mPIWVWvBDPDexne3kWX8d/309b782d0b46af0806bbf9da9df39e8c/Monowire_Splash.png",
+      "date": "2026-12-25",
+      "url": "https://cyberpunktcg.com/blog/holiday-card-reveals",
+      "seen": "2026-12-28"
+    },
+    {
+      "id": "ebb-art-qa",
+      "title": "Edgerunners Burn Bright Art Q+A with Jonny Erner",
+      "excerpt": "Cyberpunk: Edgerunners is beloved for its iconic art style. We sat down with WeirdCo Creative Director Jonny Erner to discuss the challenges and opportunities that created for the Cyberpunk TCG Creative team.",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/rH8DzccTHndSdGRA3dh9z/7bf4878146380acb056341a00240bebc/Lucy_Splash.png",
+      "date": "2026-12-23",
+      "url": "https://cyberpunktcg.com/blog/ebb-art-qa",
+      "seen": "2026-12-28"
+    },
+    {
       "id": "chicago-el-winners",
       "title": "Encrypted Legend Roundup: All 26 Winning Decklists from EOR Chicago",
       "excerpt": "The very first Encrypted Legend promos have been handed out to top performers at EOR Chicago. Here’s a look at the players and decks that secured each one.",
@@ -677,5 +695,5 @@
       "frOf": "Introducing the Official Cyberpunk Trading Card Game"
     }
   ],
-  "updatedAt": "2026-12-22T14:13:05.769Z"
+  "updatedAt": "2026-12-28T16:50:27.482Z"
 }
